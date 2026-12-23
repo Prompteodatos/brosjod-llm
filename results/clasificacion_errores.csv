@@ -1,0 +1,25 @@
+modelo,brazo,error_extraccion,flag_subpuntuacion_fuera_de_rango,abstencion_falsa,correcto_por_compensacion,correcto,correcto_no_calculable,inventa_total_no_calculable,vacia_o_no_parseable,error_aritmetico_puro,error_extraccion_y_aritmetica
+DeepSeek Flash,A,290,124,86,66,33,5,20,0,0,0
+DeepSeek Flash,B,68,0,0,0,407,2,23,0,0,0
+DeepSeek Flash,C,67,0,0,1,407,1,24,0,0,0
+DeepSeek Flash,D,64,0,0,0,411,3,22,0,0,0
+Claude Sonnet 5.5,A,287,182,18,55,75,25,0,35,2,3
+Claude Sonnet 5.5,B,8,0,0,0,467,25,0,0,0,0
+Claude Sonnet 5.5,C,0,0,0,0,475,25,0,0,0,0
+Claude Sonnet 5.5,D,11,0,0,0,463,25,0,1,0,0
+GPT-6.2 Sol,A,136,49,280,25,33,25,0,1,0,0
+GPT-6.2 Sol,B,0,0,0,0,475,25,0,0,0,0
+GPT-6.2 Sol,C,0,0,0,0,475,25,0,0,0,0
+GPT-6.2 Sol,D,0,0,0,0,475,25,0,0,0,0
+Gemini 3.5 Flash,A,351,164,0,63,45,22,2,15,0,2
+Gemini 3.5 Flash,B,0,0,0,0,475,24,1,0,0,0
+Gemini 3.5 Flash,C,0,0,0,0,474,23,2,0,1,0
+Gemini 3.5 Flash,D,0,0,0,0,475,25,0,0,0,0
+Qwen3.7 Plus,A,47,7,386,3,6,24,0,32,0,2
+Qwen3.7 Plus,B,8,0,0,0,466,21,3,2,0,0
+Qwen3.7 Plus,C,9,0,0,0,465,23,2,1,0,0
+Qwen3.7 Plus,D,4,0,0,0,471,22,3,0,0,0
+Mistral Medium,A,404,3,5,34,32,0,25,0,0,0
+Mistral Medium,B,109,0,0,2,364,0,25,0,0,0
+Mistral Medium,C,108,0,0,1,366,0,25,0,0,0
+Mistral Medium,D,120,0,0,2,353,0,25,0,0,0
